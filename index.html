@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CATIQ TEST</title>
+
+<style>
+:root{
+ --bg:#000;
+ --text:#fff;
+ --accent:#48D1B5;
+}
+.light{
+ --bg:#fff;
+ --text:#000;
+}
+
+body{
+ margin:0;
+ font-family:Arial, sans-serif;
+ background:
+ linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),
+ url("background.png");
+ background-size:cover;
+ color:var(--text);
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ min-height:100vh;
+}
+
+.container{
+ width:100%;
+ max-width:420px;
+ padding:20px;
+ text-align:center;
+}
+
+.card{
+ border:4px solid var(--text);
+ padding:18px;
+ margin-bottom:16px;
+ background:var(--bg);
+ box-shadow:8px 8px 0 var(--text);
+}
+
+button{
+ width:100%;
+ padding:14px;
+ margin-top:12px;
+ border:4px solid var(--text);
+ background:var(--bg);
+ color:var(--text);
+ font-weight:900;
+ cursor:pointer;
+ box-shadow:6px 6px 0 var(--text);
+}
+
+button:hover{
+ transform:translate(3px,3px);
+ box-shadow:none;
+}
+
+.progress-wrap{
+ border:3px solid var(--text);
+ margin-bottom:12px;
+}
+.progress-bar{
+ height:12px;
+ background:var(--accent);
+}
+
+.timer{font-weight:bold;margin-bottom:10px;font-size:20px;}
+.timer.danger{color:red;}
+
+.glitch{animation:glitch 0.2s infinite;}
+@keyframes glitch{
+ 50%{transform:translate(2px,-2px)}
+}
+
+.shake{animation:shake 0.3s;}
+@keyframes shake{
+ 25%{transform:translate(-6px,3px)}
+ 50%{transform:translate(6px,-3px)}
+}
+</style>
+</head>
+
+<body>
+<div class="container" id="app"></div>
+
+<script>
+// ===== AUDIO (FIX TANPA FOLDER) =====
+const s={
+ intro:"intro.mp3",
+ click:"klik-jawaban.mp3",
+ high:"skor-tinggi.mp3",
+ low:"skor-rendah.mp3",
+ fail:"fail-hardcore.mp3",
+ panic:"alert-panic.mp3"
+}
+
+let audio=null
+function play(n,loop=false){
+ if(audio){
+  audio.pause()
+  audio.currentTime=0
+ }
+ audio=new Audio(s[n])
+ audio.loop=loop
+ audio.volume=0.8
+ audio.play().catch(()=>{}) // anti error autoplay
+}
+
+// ===== STATE =====
+let idx=0,answers=[],hard=false,time=180,timer=null,started=false,panicTriggered=false
+let QUESTIONS=[],questions=[]
+
+// ===== LOAD JSON =====
+async function loadQuestions(){
+ try{
+  const res=await fetch("questions.json")
+  QUESTIONS=await res.json()
+ }catch(e){QUESTIONS=[]}
+}
+
+// ===== INTRO SOUND =====
+document.body.addEventListener("click",()=>{
+ if(!started){
+  play("intro")
+  started=true
+ }
+},{once:true})
+
+// ===== UTILS =====
+function shuffle(a){return [...a].sort(()=>Math.random()-0.5)}
+
+function formatTime(sec){
+ let m=Math.floor(sec/60)
+ let s=sec%60
+ return `${m}:${s<10?"0"+s:s}`
+}
+
+// ===== BADGE =====
+function getBadge(score){
+ if(score<30)return{title:"🐟 Cat Stranger",desc:"Lu gak ngerti kucing.",color:"#ff3b3b"}
+ if(score<50)return{title:"🐾 Sok Tau",desc:"Lu kebanyakan nebak.",color:"#ff8c00"}
+ if(score<70)return{title:"😼 Lumayan",desc:"Mulai ngerti dikit.",color:"#ffd700"}
+ if(score<85)return{title:"🧠 Interpreter",desc:"Lu ngerti kucing.",color:"#48D1B5"}
+ return{title:"👑 Whisperer",desc:"Lu dewa kucing.",color:"#00ffcc"}
+}
+
+// ===== RANK =====
+function getRank(score){
+ if(score<30)return"Top 92%"
+ if(score<50)return"Top 75%"
+ if(score<70)return"Top 48%"
+ if(score<85)return"Top 18%"
+ return"Top 5%"
+}
+
+// ===== START =====
+async function start(){
+ await loadQuestions()
+
+ if(!QUESTIONS.length){
+  app.innerHTML=`<div class="card">💀 Soal belum ada bro...</div>`
+  return
+ }
+
+ app.innerHTML=`
+ <div class="card">
+ ⚠️ Jawab jujur. Jangan nanya AI, teman, apalagi setan 😏
+ </div>
+
+ <button onclick="startGame(false)">Mode Santai</button>
+ <button onclick="startGame(true)">💀 Hardcore</button>
+ <button onclick="toggle()">Toggle Mode</button>
+ `
+}
+
+// ===== GAME =====
+function startGame(h){
+ hard=h
+ idx=0
+ answers=[]
+ time=180
+ panicTriggered=false
+
+ let pool=QUESTIONS
+ if(h){
+  let f=QUESTIONS.filter(q=>q.d>=2)
+  pool=f.length?f:QUESTIONS
+ }
+
+ questions=shuffle(pool)
+
+ if(hard) timerRun()
+ renderQ()
+}
+
+// ===== TIMER =====
+function timerRun(){
+ timer=setInterval(()=>{
+  time--
+
+  if(time===10 && !panicTriggered){
+   panicTriggered=true
+   play("panic",true)
+   app.classList.add("glitch")
+  }
+
+  if(time<=0) finish()
+
+  let t=document.getElementById("t")
+  if(t){
+   t.innerText=formatTime(time)
+   if(time<=10)t.classList.add("danger")
+  }
+
+ },1000)
+}
+
+// ===== RENDER =====
+function renderQ(){
+ if(idx>=questions.length)return finish()
+
+ let q=questions[idx]
+ let opts=shuffle(q.options)
+ let progress=(answers.length/questions.length)*100
+
+ app.innerHTML=`
+ <div><b>${answers.length}/${questions.length}</b></div>
+
+ <div class="progress-wrap">
+  <div class="progress-bar" style="width:${progress}%"></div>
+ </div>
+
+ <div class="card">${q.q}</div>
+
+ ${hard?`<div id="t" class="timer">${formatTime(time)}</div>`:""}
+
+ ${opts.map((o,i)=>`
+ <button onclick="answer(${i})">${o.t}</button>
+ `).join("")}
+ `
+ window.opts=opts
+}
+
+// ===== ANSWER =====
+function answer(i){
+ play("click")
+ let o=opts[i]
+ answers.push(o)
+
+ if(hard && !o.c){
+  play("fail")
+  app.classList.add("shake")
+  return finish()
+ }
+
+ idx++
+ renderQ()
+}
+
+// ===== RESULT =====
+function finish(){
+ clearInterval(timer)
+
+ let correct=answers.filter(a=>a.c).length
+ let wrong=answers.length-correct
+ let score=answers.length?Math.round((correct/answers.length)*100):0
+
+ let insight="Lu kebanyakan nebak."
+ if(correct>30) insight="Lu mulai ngerti."
+ if(correct>40) insight="Lu ngerti banget."
+
+ let badge=getBadge(score)
+ let rank=getRank(score)
+
+ if(score>=80) play("high")
+ else play("low")
+
+ renderResult(correct,wrong,score,insight,badge,rank)
+}
+
+// ===== RESULT UI =====
+function renderResult(c,w,s,insight,badge,rank){
+ app.innerHTML=`
+ <div class="card glitch">CATIQ RESULT</div>
+
+ <h1>${s}%</h1>
+
+ <div class="card">✔ ${c} benar<br>❌ ${w} salah</div>
+
+ <div class="card" style="border-color:${badge.color}">
+ <b>${badge.title}</b><br>${badge.desc}
+ </div>
+
+ <div class="card">🏆 ${rank}</div>
+
+ <div class="card">${insight}</div>
+
+ <button onclick="shareIG(${c},${w},${s},'${insight}')">🚀 Share IG</button>
+ <button onclick="location.reload()">Main Lagi</button>
+ `
+}
+
+// ===== SHARE =====
+async function shareIG(c,w,s,insight){
+
+ let badge=getBadge(s)
+ let rank=getRank(s)
+
+ let canvas=document.createElement("canvas")
+ canvas.width=1080
+ canvas.height=1920
+ let ctx=canvas.getContext("2d")
+
+ let img=new Image()
+ img.src="background.png"
+
+ img.onload=async()=>{
+
+  ctx.drawImage(img,0,0,1080,1920)
+
+  ctx.fillStyle="rgba(0,0,0,0.8)"
+  ctx.fillRect(0,0,1080,1920)
+
+  ctx.textAlign="center"
+
+  ctx.fillStyle="#ff3b3b"
+  ctx.font="bold 60px Arial"
+  ctx.fillText("INI BUKAN QUIZ",540,200)
+
+  ctx.fillStyle="#fff"
+  ctx.font="bold 200px Arial"
+  ctx.fillText(s+"%",540,700)
+
+  ctx.fillStyle=badge.color
+  ctx.font="bold 70px Arial"
+  ctx.fillText(badge.title,540,950)
+
+  ctx.fillStyle="#fff"
+  ctx.font="bold 50px Arial"
+  ctx.fillText(rank,540,1100)
+
+  ctx.font="bold 50px Arial"
+  wrapText(ctx,insight,540,1300,800,60)
+
+  ctx.fillStyle="#48D1B5"
+  ctx.fillText("LU BERANI NGALAHIN GUE?",540,1600)
+
+  canvas.toBlob(async(blob)=>{
+   const file=new File([blob],"catiq.png",{type:"image/png"})
+   if(navigator.share){
+    await navigator.share({files:[file]})
+   }
+  })
+ }
+}
+
+// ===== WRAP TEXT =====
+function wrapText(ctx,text,x,y,maxWidth,lineHeight){
+ let words=text.split(" ")
+ let line=""
+ for(let n=0;n<words.length;n++){
+  let test=line+words[n]+" "
+  if(ctx.measureText(test).width>maxWidth&&n>0){
+   ctx.fillText(line,x,y)
+   line=words[n]+" "
+   y+=lineHeight
+  }else line=test
+ }
+ ctx.fillText(line,x,y)
+}
+
+// ===== TOGGLE =====
+function toggle(){
+ document.body.classList.toggle("light")
+}
+
+// INIT
+start()
+</script>
+</body>
+</html>

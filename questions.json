@@ -1,0 +1,1322 @@
+[
+  {
+    "q": "Apa nama ilmiah dari spesies kucing domestik?",
+    "cat": "taxonomy",
+    "d": 1,
+    "options": [
+      { "t": "Panthera leo", "c": false, "r": "singa" },
+      { "t": "Felis catus", "c": true },
+      { "t": "Acinonyx jubatus", "c": false, "r": "cheetah" },
+      { "t": "Felis chaus", "c": false, "r": "kucing_hutan_rawa" }
+    ]
+  },
+  {
+    "q": "Berapa rata-rata jam tidur kucing domestik dalam sehari?",
+    "cat": "behavior",
+    "d": 1,
+    "options": [
+      { "t": "4 - 6 jam", "c": false, "r": "terlalu_singkat" },
+      { "t": "12 - 16 jam", "c": true },
+      { "t": "20 - 22 jam", "c": false, "r": "terlalu_lama" },
+      { "t": "8 - 10 jam", "c": false, "r": "jam_tidur_manusia" }
+    ]
+  },
+  {
+    "q": "Ras kucing apa yang dikenal tidak memiliki bulu sama sekali atau sangat tipis?",
+    "cat": "breeds",
+    "d": 1,
+    "options": [
+      { "t": "Persia", "c": false, "r": "bulu_panjang" },
+      { "t": "Sphynx", "c": true },
+      { "t": "Maine Coon", "c": false, "r": "ras_besar_berbulu" },
+      { "t": "Ragdoll", "c": false, "r": "ras_bulu_lebat" }
+    ]
+  },
+  {
+    "q": "Suara mendengkur (purring) pada kucing umumnya menandakan apa?",
+    "cat": "behavior",
+    "d": 1,
+    "options": [
+      { "t": "Marah besar", "c": false, "r": "sinyal_agresi" },
+      { "t": "Nyaman atau menenangkan diri", "c": true },
+      { "t": "Sangat lapar", "c": false, "r": "meow_lebih_umum" },
+      { "t": "Ingin berburu", "c": false, "r": "biasanya_diam" }
+    ]
+  },
+  {
+    "q": "Apa warna mata yang paling sering dimiliki oleh kucing ras Siam asli?",
+    "cat": "breeds",
+    "d": 2,
+    "options": [
+      { "t": "Hijau", "c": false, "r": "warna_umum_domestik" },
+      { "t": "Biru", "c": true },
+      { "t": "Kuning tembaga", "c": false, "r": "ras_british_shorthair" },
+      { "t": "Heterochromia", "c": false, "r": "beda_warna" }
+    ]
+  },
+  {
+    "q": "Kucing termasuk ke dalam kelompok hewan apa berdasarkan jenis makanannya?",
+    "cat": "diet",
+    "d": 2,
+    "options": [
+      { "t": "Omnivora", "c": false, "r": "pemakan_segalanya" },
+      { "t": "Karnivora obligat", "c": true },
+      { "t": "Herbivora", "c": false, "r": "pemakan_tumbuhan" },
+      { "t": "Insektivora", "c": false, "r": "pemakan_serangga" }
+    ]
+  },
+  {
+    "q": "Berapa jumlah kelopak mata yang dimiliki oleh seekor kucing?",
+    "cat": "anatomy",
+    "d": 2,
+    "options": [
+      { "t": "2", "c": false, "r": "kelopak_atas_dan_bawah_saja" },
+      { "t": "3", "c": true },
+      { "t": "4", "c": false, "r": "kebanyakan" },
+      { "t": "1", "c": false, "r": "tidak_normal" }
+    ]
+  },
+  {
+    "q": "Apa sebutan untuk pola bulu kucing yang memiliki tiga warna (biasanya putih, oranye, hitam)?",
+    "cat": "genetics",
+    "d": 2,
+    "options": [
+      { "t": "Tabby", "c": false, "r": "pola_loreng" },
+      { "t": "Calico", "c": true },
+      { "t": "Tortoiseshell", "c": false, "r": "dua_warna_tanpa_putih" },
+      { "t": "Bicolor", "c": false, "r": "hanya_dua_warna" }
+    ]
+  },
+  {
+    "q": "Mengapa kucing sering kali mendarat dengan kakinya terlebih dahulu saat jatuh?",
+    "cat": "physiology",
+    "d": 2,
+    "options": [
+      { "t": "Karena penglihatan malam", "c": false, "r": "tidak_berhubungan" },
+      { "t": "Refleks meluruskan (righting reflex)", "c": true },
+      { "t": "Tulang ekor yang berat", "c": false, "r": "ekor_hanya_penyeimbang" },
+      { "t": "Otot perut yang keras", "c": false, "r": "bukan_faktor_utama" }
+    ]
+  },
+  {
+    "q": "Asam amino esensial apa yang wajib ada dalam makanan kucing agar tidak buta?",
+    "cat": "diet",
+    "d": 3,
+    "options": [
+      { "t": "Lisin", "c": false, "r": "untuk_sistem_imun" },
+      { "t": "Taurin", "c": true },
+      { "t": "Glukosamin", "c": false, "r": "untuk_sendi" },
+      { "t": "Sistin", "c": false, "r": "asam_amino_non_esensial_utama" }
+    ]
+  },
+  {
+    "q": "Dari mana asal mula ras kucing Manx yang terkenal tidak memiliki ekor?",
+    "cat": "breeds",
+    "d": 3,
+    "options": [
+      { "t": "Pulau Madagaskar", "c": false, "r": "habitat_lemur" },
+      { "t": "Pulau Man (Isle of Man)", "c": true },
+      { "t": "Pegunungan Alpen", "c": false, "r": "eropa_daratan" },
+      { "t": "Dataran Tinggi Skotlandia", "c": false, "r": "asal_scottish_fold" }
+    ]
+  },
+  {
+    "q": "Berapa suhu tubuh normal rata-rata pada kucing domestik dewasa?",
+    "cat": "physiology",
+    "d": 3,
+    "options": [
+      { "t": "36.5 - 37.5 °C", "c": false, "r": "suhu_normal_manusia" },
+      { "t": "38.1 - 39.2 °C", "c": true },
+      { "t": "35.0 - 36.0 °C", "c": false, "r": "hipotermia_kucing" },
+      { "t": "40.0 - 41.5 °C", "c": false, "r": "demam_tinggi" }
+    ]
+  },
+  {
+    "q": "Apa nama kelenjar yang menghasilkan aroma di dahi kucing untuk menandai wilayahnya?",
+    "cat": "anatomy",
+    "d": 3,
+    "options": [
+      { "t": "Kelenjar sebasea", "c": false, "r": "kelenjar_minyak_umum" },
+      { "t": "Kelenjar temporal", "c": true },
+      { "t": "Kelenjar anal", "c": false, "r": "terletak_di_dekat_anus" },
+      { "t": "Kelenjar tiroid", "c": false, "r": "kelenjar_hormon" }
+    ]
+  },
+  {
+    "q": "Hampir semua kucing Calico berjenis kelamin betina karena gen warna bulu terkait dengan...",
+    "cat": "genetics",
+    "d": 3,
+    "options": [
+      { "t": "Kromosom Y", "c": false, "r": "kromosom_jantan" },
+      { "t": "Kromosom X", "c": true },
+      { "t": "Autosom dominan", "c": false, "r": "tidak_terikat_seks" },
+      { "t": "Mitokondria DNA", "c": false, "r": "warisan_maternal_saja" }
+    ]
+  },
+  {
+    "q": "Berapa lama masa kehamilan rata-rata pada kucing domestik?",
+    "cat": "reproduction",
+    "d": 3,
+    "options": [
+      { "t": "45 - 50 hari", "c": false, "r": "terlalu_cepat" },
+      { "t": "63 - 65 hari", "c": true },
+      { "t": "75 - 80 hari", "c": false, "r": "terlalu_lama" },
+      { "t": "30 - 35 hari", "c": false, "r": "masa_kelinci" }
+    ]
+  },
+  {
+    "q": "Apa fungsi utama dari kumis (vibrissae) di atas mata kucing?",
+    "cat": "anatomy",
+    "d": 3,
+    "options": [
+      { "t": "Mengunyah makanan", "c": false, "r": "bukan_alat_mastication" },
+      { "t": "Mendeteksi gerakan udara dan melindungi mata", "c": true },
+      { "t": "Mendengar suara frekuensi tinggi", "c": false, "r": "fungsi_telinga" },
+      { "t": "Mengatur tekanan darah", "c": false, "r": "tidak_berhubungan" }
+    ]
+  },
+  {
+    "q": "Apa nama ilmiah dari tanaman yang sering membuat kucing bertingkah aneh (mabuk)?",
+    "cat": "botany",
+    "d": 3,
+    "options": [
+      { "t": "Mentha piperita", "c": false, "r": "peppermint" },
+      { "t": "Nepeta cataria", "c": true },
+      { "t": "Cannabis sativa", "c": false, "r": "ganja" },
+      { "t": "Lavandula angustifolia", "c": false, "r": "lavender" }
+    ]
+  },
+  {
+    "q": "Senyawa kimia spesifik apa di dalam catnip yang memicu reaksi euforia pada kucing?",
+    "cat": "biochemistry",
+    "d": 4,
+    "options": [
+      { "t": "Kafein", "c": false, "r": "stimulan_pada_manusia" },
+      { "t": "Nepetalactone", "c": true },
+      { "t": "Menthol", "c": false, "r": "rasa_dingin" },
+      { "t": "Capsaicin", "c": false, "r": "rasa_pedas" }
+    ]
+  },
+  {
+    "q": "Mengapa kucing tidak bisa merasakan rasa manis?",
+    "cat": "physiology",
+    "d": 4,
+    "options": [
+      { "t": "Gigi mereka terlalu tajam", "c": false, "r": "struktur_gigi" },
+      { "t": "Mutasi genetik reseptor TAS1R2 dan TAS1R3", "c": true },
+      { "t": "Air liur mereka terlalu asam", "c": false, "r": "ph_air_liur" },
+      { "t": "Kurangnya enzim amilase", "c": false, "r": "membantu_pencernaan" }
+    ]
+  },
+  {
+    "q": "Apa nama kondisi medis di mana kucing memiliki jumlah jari kaki lebih banyak dari normal?",
+    "cat": "anatomy",
+    "d": 4,
+    "options": [
+      { "t": "Polidaktili", "c": true },
+      { "t": "Sindaktili", "c": false, "r": "jari_menempel" },
+      { "t": "Artritis", "c": false, "r": "radang_sendi" },
+      { "t": "Hipertrofi", "c": false, "r": "pembesaran_otot" }
+    ]
+  },
+  {
+    "q": "Kucing ras Munchkin memiliki kaki pendek yang disebabkan oleh kondisi...",
+    "cat": "genetics",
+    "d": 4,
+    "options": [
+      { "t": "Osteogenesis imperfecta", "c": false, "r": "tulang_rapuh" },
+      { "t": "Akondroplasia atau hipondroplasia genetik", "c": true },
+      { "t": "Riketsia", "c": false, "r": "kekurangan_vitamin_d" },
+      { "t": "Skoliosis", "c": false, "r": "kelainan_tulang_belakang" }
+    ]
+  },
+  {
+    "q": "Berapa banyak tulang yang dimiliki rata-rata tubuh kucing domestik (lebih banyak dari manusia)?",
+    "cat": "anatomy",
+    "d": 4,
+    "options": [
+      { "t": "206", "c": false, "r": "tulang_manusia" },
+      { "t": "230 - 245", "c": true },
+      { "t": "180 - 195", "c": false, "r": "terlalu_sedikit" },
+      { "t": "300 - 320", "c": false, "r": "terlalu_banyak" }
+    ]
+  },
+  {
+    "q": "Bulu kucing yang berdiri tegak (piloereksi) dikendalikan oleh otot kecil bernama...",
+    "cat": "anatomy",
+    "d": 4,
+    "options": [
+      { "t": "Musculus masseter", "c": false, "r": "otot_rahang" },
+      { "t": "Musculus arrector pili", "c": true },
+      { "t": "Musculus latissimus dorsi", "c": false, "r": "otot_punggung" },
+      { "t": "Musculus gastrocnemius", "c": false, "r": "otot_betis" }
+    ]
+  },
+  {
+    "q": "Parasit protozoa apa yang menggunakan kucing sebagai inang definitif tunggalnya untuk reproduksi seksual?",
+    "cat": "medicine",
+    "d": 4,
+    "options": [
+      { "t": "Giardia lamblia", "c": false, "r": "parasit_usus_umum" },
+      { "t": "Toxoplasma gondii", "c": true },
+      { "t": "Cryptosporidium", "c": false, "r": "menyebabkan_diare" },
+      { "t": "Babesia canis", "c": false, "r": "parasit_pada_anjing" }
+    ]
+  },
+  {
+    "q": "Berapa frekuensi tertinggi yang bisa didengar oleh telinga kucing domestik?",
+    "cat": "physiology",
+    "d": 4,
+    "options": [
+      { "t": "20,000 Hz", "c": false, "r": "batas_manusia" },
+      { "t": "64,000 Hz", "c": true },
+      { "t": "45,000 Hz", "c": false, "r": "batas_anjing" },
+      { "t": "100,000 Hz", "c": false, "r": "batas_kelelawar" }
+    ]
+  },
+  {
+    "q": "Apa nama protein spesifik dalam air liur kucing yang menyebabkan alergi pada manusia?",
+    "cat": "immunology",
+    "d": 5,
+    "options": [
+      { "t": "Can f 1", "c": false, "r": "alergen_anjing" },
+      { "t": "Fel d 1", "c": true },
+      { "t": "Bos d 2", "c": false, "r": "alergen_sapi" },
+      { "t": "Gal d 1", "c": false, "r": "alergen_telur_ayam" }
+    ]
+  },
+  {
+    "q": "Pada proses pembentukan warna kucing tortoiseshell, fenomena genetik apa yang terjadi pada tingkat sel?",
+    "cat": "genetics",
+    "d": 5,
+    "options": [
+      { "t": "Poliploidi", "c": false, "r": "penambahan_set_kromosom" },
+      { "t": "Inaktivasi kromosom X (Lyonization)", "c": true },
+      { "t": "Pindah silang", "c": false, "r": "crossing_over_saat_meiosis" },
+      { "t": "Delesi somatik", "c": false, "r": "kehilangan_segmen_dna" }
+    ]
+  },
+  {
+    "q": "Mengapa kucing Siamese memiliki titik warna lebih gelap di ujung kaki, telinga, dan ekor?",
+    "cat": "genetics",
+    "d": 5,
+    "options": [
+      { "t": "Karena paparan sinar matahari", "c": false, "r": "proses_melanogenesis_luar" },
+      { "t": "Enzim tirosinase yang sensitif terhadap suhu (mutasi gen C)", "c": true },
+      { "t": "Karena sirkulasi darah yang lebih cepat", "c": false, "r": "tidak_beralasan" },
+      { "t": "Akumulasi zat besi di ujung tubuh", "c": false, "r": "kesalahan_interpretasi" }
+    ]
+  },
+  {
+    "q": "Organ penglihatan kucing memiliki lapisan pemantul cahaya di belakang retina yang disebut apa?",
+    "cat": "anatomy",
+    "d": 5,
+    "options": [
+      { "t": "Cornea lucida", "c": false, "r": "istilah_palsu" },
+      { "t": "Tapetum lucidum", "c": true },
+      { "t": "Sclera reflecta", "c": false, "r": "bagian_putih_mata" },
+      { "t": "Iris iridophora", "c": false, "r": "bagian_berwarna" }
+    ]
+  },
+  {
+    "q": "Berapa jumlah kromosom diploid (2n) yang dimiliki oleh kucing domestik?",
+    "cat": "genetics",
+    "d": 5,
+    "options": [
+      { "t": "46", "c": false, "r": "jumlah_kromosom_manusia" },
+      { "t": "38", "c": true },
+      { "t": "78", "c": false, "r": "jumlah_kromosom_anjing" },
+      { "t": "32", "c": false, "r": "jumlah_kromosom_kelinci" }
+    ]
+  },
+  {
+    "q": "Vitamin apa yang tidak bisa diproduksi oleh tubuh kucing dari beta-karoten?",
+    "cat": "diet",
+    "d": 5,
+    "options": [
+      { "t": "Vitamin C", "c": false, "r": "kucing_bisa_sintesis_sendiri" },
+      { "t": "Vitamin A", "c": true },
+      { "t": "Vitamin D", "c": false, "r": "didapat_dari_sinar_uv" },
+      { "t": "Vitamin E", "c": false, "r": "didapat_dari_lemak" }
+    ]
+  },
+  {
+    "q": "Bagian lidah kucing yang kasar dan berfungsi mengikis daging serta merapikan bulu ditutupi oleh...",
+    "cat": "anatomy",
+    "d": 5,
+    "options": [
+      { "t": "Papila sirkumvalata", "c": false, "r": "merasakan_pahit" },
+      { "t": "Papila filiformis berkeratin", "c": true },
+      { "t": "Papila fungiformis", "c": false, "r": "untuk_pengecap_rasa" },
+      { "t": "Papila foliata", "c": false, "r": "lipatan_samping" }
+    ]
+  },
+  {
+    "q": "Apa nama sindrom yang terjadi ketika seekor kucing jantan memiliki kromosom XXY dan berbulu Calico?",
+    "cat": "genetics",
+    "d": 6,
+    "options": [
+      { "t": "Sindrom Down", "c": false, "r": "trisomi_21" },
+      { "t": "Sindrom Klinefelter", "c": true },
+      { "t": "Sindrom Turner", "c": false, "r": "monosomi_x" },
+      { "t": "Sindrom Edwards", "c": false, "r": "trisomi_18" }
+    ]
+  },
+  {
+    "q": "Penyakit 'Feline Infectious Peritonitis' (FIP) disebabkan oleh mutasi dari virus apa?",
+    "cat": "medicine",
+    "d": 6,
+    "options": [
+      { "t": "Feline Parvovirus", "c": false, "r": "penyebab_panleukopenia" },
+      { "t": "Feline Enteric Coronavirus (FECV)", "c": true },
+      { "t": "Feline Calicivirus", "c": false, "r": "penyebab_flu_kucing" },
+      { "t": "Feline Immunodeficiency Virus", "c": false, "r": "penyebab_fiv" }
+    ]
+  },
+  {
+    "q": "Kondisi di mana kucing memakan benda-benda non-makanan seperti plastik atau kain disebut...",
+    "cat": "behavior",
+    "d": 6,
+    "options": [
+      { "t": "Polidipsia", "c": false, "r": "minum_berlebihan" },
+      { "t": "Pica", "c": true },
+      { "t": "Polifagia", "c": false, "r": "makan_berlebihan" },
+      { "t": "Koprofagia", "c": false, "r": "memakan_feses" }
+    ]
+  },
+  {
+    "q": "Apa jenis golongan darah yang paling langka pada kucing domestik secara global?",
+    "cat": "hematology",
+    "d": 6,
+    "options": [
+      { "t": "Golongan Darah A", "c": false, "r": "paling_umum" },
+      { "t": "Golongan Darah AB", "c": true },
+      { "t": "Golongan Darah B", "c": false, "r": "umum_pada_ras_tertentu" },
+      { "t": "Golongan Darah O", "c": false, "r": "tidak_ada_pada_kucing" }
+    ]
+  },
+  {
+    "q": "Asam lemak esensial apa yang hanya bisa didapatkan kucing dari jaringan hewan dan tidak dapat disintesis dari asam linoleat?",
+    "cat": "diet",
+    "d": 6,
+    "options": [
+      { "t": "Asam oleat", "c": false, "r": "omega_9" },
+      { "t": "Asam arakidonat", "c": true },
+      { "t": "Asam palmitat", "c": false, "r": "lemak_jenuh" },
+      { "t": "Asam stearat", "c": false, "r": "asam_lemak_jenuh_umum" }
+    ]
+  },
+  {
+    "q": "Selama ovulasi, kucing memerlukan rangsangan fisik (induced ovulator). Apa yang memicu pelepasan sel telur?",
+    "cat": "reproduction",
+    "d": 6,
+    "options": [
+      { "t": "Aroma feromon jantan", "c": false, "r": "hanya_menarik_perhatian" },
+      { "t": "Spina (duri keratin) pada penis jantan saat kopulasi", "c": true },
+      { "t": "Suhu lingkungan yang hangat", "c": false, "r": "bukan_faktor_biologis_utama" },
+      { "t": "Perubahan kadar estrogen harian", "c": false, "r": "hanya_mempersiapkan_estrus" }
+    ]
+  },
+  {
+    "q": "Apa nama tulang selangka (clavicle) pada kucing yang tidak terhubung dengan tulang lain (mengambang)?",
+    "cat": "anatomy",
+    "d": 6,
+    "options": [
+      { "t": "Sternum", "c": false, "r": "tulang_dada" },
+      { "t": "Clavicula vestigial", "c": true },
+      { "t": "Scapula", "c": false, "r": "tulang_belikat" },
+      { "t": "Coracoid", "c": false, "r": "tulang_pada_burung" }
+    ]
+  },
+  {
+    "q": "Seberapa cepat detak jantung normal per menit (bpm) pada kucing yang sedang istirahat?",
+    "cat": "physiology",
+    "d": 6,
+    "options": [
+      { "t": "60 - 100 bpm", "c": false, "r": "detak_jantung_manusia" },
+      { "t": "140 - 220 bpm", "c": true },
+      { "t": "80 - 120 bpm", "c": false, "r": "detak_jantung_anjing_besar" },
+      { "t": "250 - 300 bpm", "c": false, "r": "takikardia" }
+    ]
+  },
+  {
+    "q": "Kucing memiliki penglihatan warna yang terbatas (dikromatik). Warna apa yang paling sulit mereka bedakan?",
+    "cat": "physiology",
+    "d": 7,
+    "options": [
+      { "t": "Biru", "c": false, "r": "bisa_dilihat_jelas" },
+      { "t": "Merah", "c": true },
+      { "t": "Hijau", "c": false, "r": "masih_bisa_dirasakan" },
+      { "t": "Kuning", "c": false, "r": "terlihat_sebagai_kuning_pucat" }
+    ]
+  },
+  {
+    "q": "Apa nama kondisi genetik yang menyebabkan kucing Scottish Fold memiliki telinga menekuk tetapi juga dapat menderita kelainan sendi parah?",
+    "cat": "genetics",
+    "d": 7,
+    "options": [
+      { "t": "Osteosarkoma", "c": false, "r": "kanker_tulang" },
+      { "t": "Osteokondrodisplasia", "c": true },
+      { "t": "Hiperostosis", "c": false, "r": "pertumbuhan_tulang_berlebih" },
+      { "t": "Spondilosis", "c": false, "r": "degenerasi_tulang_belakang" }
+    ]
+  },
+  {
+    "q": "Berapa banyak otot yang mengendalikan satu daun telinga (pinna) pada kucing?",
+    "cat": "anatomy",
+    "d": 7,
+    "options": [
+      { "t": "12 otot", "c": false, "r": "terlalu_sedikit" },
+      { "t": "32 otot", "c": true },
+      { "t": "6 otot", "c": false, "r": "otot_mata_manusia" },
+      { "t": "24 otot", "c": false, "r": "kurang_tepat" }
+    ]
+  },
+  {
+    "q": "Pada sistem pencernaan kucing, bagian usus mana yang sangat pendek dibandingkan hewan omnivora?",
+    "cat": "anatomy",
+    "d": 7,
+    "options": [
+      { "t": "Duodenum", "c": false, "r": "bagian_awal_usus_halus" },
+      { "t": "Sekum (caecum)", "c": true },
+      { "t": "Yeyunum", "c": false, "r": "bagian_tengah_usus_halus" },
+      { "t": "Ileum", "c": false, "r": "bagian_akhir_usus_halus" }
+    ]
+  },
+  {
+    "q": "Penyakit autoimun apa pada kucing yang menyerang gusi dan menyebabkan sariawan parah yang kronis?",
+    "cat": "medicine",
+    "d": 7,
+    "options": [
+      { "t": "Gingivitis ringan", "c": false, "r": "masalah_umum" },
+      { "t": "Feline Chronic Gingivostomatitis (FCGS)", "c": true },
+      { "t": "Periodontitis", "c": false, "r": "kerusakan_jaringan_penyangga" },
+      { "t": "Resorpsi gigi somatik", "c": false, "r": "penghancuran_akar_gigi" }
+    ]
+  },
+  {
+    "q": "Apa fungsi kantung kecil di tepi bawah telinga luar kucing yang bernama kantung Henry (Henry's pocket)?",
+    "cat": "anatomy",
+    "d": 7,
+    "options": [
+      { "t": "Menyimpan kotoran telinga", "c": false, "r": "bukan_fungsi_fisiologis" },
+      { "t": "Membantu melipat telinga dan mendeteksi suara frekuensi tinggi", "c": true },
+      { "t": "Mengeluarkan minyak", "c": false, "r": "tidak_mengandung_kelenjar_minyak" },
+      { "t": "Sebagai alat keseimbangan", "c": false, "r": "itu_fungsi_telinga_dalam" }
+    ]
+  },
+  {
+    "q": "Mengapa kucing jantan calico/tortoiseshell hampir selalu steril (mandul)?",
+    "cat": "genetics",
+    "d": 7,
+    "options": [
+      { "t": "Kurangnya hormon testosteron", "c": false, "r": "efek_sekunder" },
+      { "t": "Adanya kromosom X ekstra yang mengganggu spermatogenesis", "c": true },
+      { "t": "Karena mutasi gen lethal", "c": false, "r": "gen_lethal_membunuh_embrio" },
+      { "t": "Kerusakan pada vas deferens", "c": false, "r": "kelainan_struktural" }
+    ]
+  },
+  {
+    "q": "Apa nama sel imun pada kulit kucing yang berperan dalam reaksi alergi gigitan kutu?",
+    "cat": "immunology",
+    "d": 7,
+    "options": [
+      { "t": "Eritrosit", "c": false, "r": "sel_darah_merah" },
+      { "t": "Sel mast (Mast cell)", "c": true },
+      { "t": "Trombosit", "c": false, "r": "pembekuan_darah" },
+      { "t": "Osteoklas", "c": false, "r": "perombak_tulang" }
+    ]
+  },
+  {
+    "q": "Apa istilah medis untuk kondisi pupil mata kucing yang ukurannya tidak sama besar?",
+    "cat": "medicine",
+    "d": 8,
+    "options": [
+      { "t": "Miosis", "c": false, "r": "pupil_mengecil" },
+      { "t": "Anisokoria", "c": true },
+      { "t": "Mydriasis", "c": false, "r": "pupil_melebar" },
+      { "t": "Nistagmus", "c": false, "r": "gerakan_mata_ritmis" }
+    ]
+  },
+  {
+    "q": "Enzim hati apa yang tidak dimiliki kucing sehingga mereka sangat rentan terhadap keracunan parasetamol?",
+    "cat": "pharmacology",
+    "d": 8,
+    "options": [
+      { "t": "Katalase", "c": false, "r": "pemecah_hidrogen_peroksida" },
+      { "t": "Glukuronosiltransferase (UDP-glucuronosyltransferase)", "c": true },
+      { "t": "Amilase", "c": false, "r": "pemecah_karbohidrat" },
+      { "t": "Lipase", "c": false, "r": "pemecah_lemak" }
+    ]
+  },
+  {
+    "q": "Mutasi pada gen apa yang menyebabkan rambut kucing jenis Devon Rex bergelombang dan pendek?",
+    "cat": "genetics",
+    "d": 8,
+    "options": [
+      { "t": "Gen FGF5", "c": false, "r": "mengatur_panjang_bulu" },
+      { "t": "Gen KRT71 (Keratin 71)", "c": true },
+      { "t": "Gen HR", "c": false, "r": "menyebabkan_kebotakan" },
+      { "t": "Gen MC1R", "c": false, "r": "mengatur_warna_oranye" }
+    ]
+  },
+  {
+    "q": "Berapa lama waktu yang dibutuhkan sel darah merah baru (eritrosit) untuk matang di sumsum tulang kucing?",
+    "cat": "hematology",
+    "d": 8,
+    "options": [
+      { "t": "2 - 3 hari", "c": false, "r": "terlalu_cepat" },
+      { "t": "7 - 10 hari", "c": true },
+      { "t": "20 - 25 hari", "c": false, "r": "terlalu_lama" },
+      { "t": "14 - 16 hari", "c": false, "r": "waktu_pada_manusia" }
+    ]
+  },
+  {
+    "q": "Apa nama reseptor pada ginjal kucing yang menjadi target utama penurunan fungsi pada penyakit ginjal kronis (CKD)?",
+    "cat": "medicine",
+    "d": 8,
+    "options": [
+      { "t": "Reseptor insulin", "c": false, "r": "pengaturan_gula_darah" },
+      { "t": "Nefron dan glomerulus spesifik", "c": true },
+      { "t": "Reseptor beta-2", "c": false, "r": "sistem_pernapasan" },
+      { "t": "Reseptor kalsitonin", "c": false, "r": "metabolisme_kalsium" }
+    ]
+  },
+  {
+    "q": "Apa nama kondisi di mana kornea kucing mengalami pembentukan jaringan parut hitam atau kecokelatan yang keras?",
+    "cat": "medicine",
+    "d": 8,
+    "options": [
+      { "t": "Katarak", "c": false, "r": "kekeruhan_lensa" },
+      { "t": "Sekuestrum kornea (Corneal sequestrum)", "c": true },
+      { "t": "Glaukoma", "c": false, "r": "tekanan_intraokular_tinggi" },
+      { "t": "Uveitis", "c": false, "r": "radang_uvea" }
+    ]
+  },
+  {
+    "q": "Kucing memiliki jenis antibodi (immunoglobulin) utama dalam kolostrum (susu pertama) yang disebut apa?",
+    "cat": "immunology",
+    "d": 8,
+    "options": [
+      { "t": "IgE", "c": false, "r": "respons_alergi" },
+      { "t": "IgG", "c": true },
+      { "t": "IgD", "c": false, "r": "fungsi_tidak_spesifik" },
+      { "t": "IgM", "c": false, "r": "respons_awal" }
+    ]
+  },
+  {
+    "q": "Di mana letak kelenjar 'supracaudal' pada kucing yang sering memicu kondisi 'stud tail'?",
+    "cat": "anatomy",
+    "d": 8,
+    "options": [
+      { "t": "Bagian bawah perut", "c": false, "r": "area_kelenjar_susu" },
+      { "t": "Pangkal ekor bagian atas", "c": true },
+      { "t": "Sela-sela jari kaki", "c": false, "r": "kelenjar_keringat" },
+      { "t": "Belakang telinga", "c": false, "r": "kelenjar_aroma_temporal" }
+    ]
+  },
+  {
+    "q": "Senyawa toksik apa dalam bawang merah dan bawang putih yang menyebabkan anemia Heinz body pada kucing?",
+    "cat": "toxicology",
+    "d": 8,
+    "options": [
+      { "t": "Solanin", "c": false, "r": "racun_kentang_hijau" },
+      { "t": "N-propil disulfida", "c": true },
+      { "t": "Asam oksalat", "c": false, "r": "merusak_ginjal" },
+      { "t": "Teobromin", "c": false, "r": "racun_cokelat" }
+    ]
+  },
+  {
+    "q": "Apa nama fobia atau rasa takut yang berlebihan terhadap kucing?",
+    "cat": "psychology",
+    "d": 8,
+    "options": [
+      { "t": "Arachnophobia", "c": false, "r": "takut_laba_laba" },
+      { "t": "Ailurophobia", "c": true },
+      { "t": "Cynophobia", "c": false, "r": "takut_anjing" },
+      { "t": "Ophidiophobia", "c": false, "r": "takut_ular" }
+    ]
+  },
+  {
+    "q": "Apa fungsi utama dari hormon relaksin pada kucing betina yang sedang hamil?",
+    "cat": "endocrinology",
+    "d": 8,
+    "options": [
+      { "t": "Merangsang produksi susu", "c": false, "r": "fungsi_prolaktin" },
+      { "t": "Mengendurkan ligamen panggul sebelum melahirkan", "c": true },
+      { "t": "Memicu kontraksi rahim", "c": false, "r": "fungsi_oksitosin" },
+      { "t": "Menghentikan estrus", "c": false, "r": "fungsi_progesteron" }
+    ]
+  },
+  {
+    "q": "Kucing dapat mengalami penyakit 'Acromegaly' akibat tumor yang memproduksi hormon apa secara berlebihan?",
+    "cat": "endocrinology",
+    "d": 9,
+    "options": [
+      { "t": "Kortisol", "c": false, "r": "menyebabkan_cushing" },
+      { "t": "Hormon pertumbuhan (Growth Hormone)", "c": true },
+      { "t": "Tiroksin", "c": false, "r": "menyebabkan_hipertiroidisme" },
+      { "t": "Insulin", "c": false, "r": "menyebabkan_hipoglikemia" }
+    ]
+  },
+  {
+    "q": "Apa nama klasifikasi filogenetik subfamili tempat kucing domestik bernaung?",
+    "cat": "taxonomy",
+    "d": 9,
+    "options": [
+      { "t": "Pantherinae", "c": false, "r": "subfamili_kucing_besar" },
+      { "t": "Felinae", "c": true },
+      { "t": "Machairodontinae", "c": false, "r": "kucing_gigi_pedang_punah" },
+      { "t": "Acinonychinae", "c": false, "r": "klasifikasi_lama_cheetah" }
+    ]
+  },
+  {
+    "q": "Manakah gen yang bertanggung jawab atas hilangnya ekor pada ras kucing Manx?",
+    "cat": "genetics",
+    "d": 9,
+    "options": [
+      { "t": "Gen S", "c": false, "r": "gen_piebald_putih" },
+      { "t": "Gen M (Manx gene)", "c": true },
+      { "t": "Gen Fd", "c": false, "r": "gen_scottish_fold" },
+      { "t": "Gen Wh", "c": false, "r": "gen_wirehair" }
+    ]
+  },
+  {
+    "q": "Pada proses pembekuan darah kucing, faktor pembekuan apa yang paling sering defisien pada penyakit Hemofilia B?",
+    "cat": "hematology",
+    "d": 9,
+    "options": [
+      { "t": "Faktor VIII", "c": false, "r": "hemofilia_a" },
+      { "t": "Faktor IX", "c": true },
+      { "t": "Faktor X", "c": false, "r": "defisiensi_faktor_stuart_prower" },
+      { "t": "Faktor XII", "c": false, "r": "hageman_trait_tanpa_gejala" }
+    ]
+  },
+  {
+    "q": "Zat kimia beracun apa dalam bunga lili yang menyebabkan nekrosis tubular akut ginjal pada kucing?",
+    "cat": "toxicology",
+    "d": 9,
+    "options": [
+      { "t": "Solanin", "c": false, "r": "toksin_pada_tomat" },
+      { "t": "Toksin lili yang belum teridentifikasi sepenuhnya (senyawa larut air)", "c": true },
+      { "t": "Sianida", "c": false, "r": "toksin_singkong" },
+      { "t": "Ricinn", "c": false, "r": "toksin_jarak" }
+    ]
+  },
+  {
+    "q": "Apa nama kondisi degenerasi neurologis pada anak kucing yang disebabkan oleh infeksi parvovirus (panleukopenia) saat dalam kandungan?",
+    "cat": "neurology",
+    "d": 9,
+    "options": [
+      { "t": "Ensefalitis", "c": false, "r": "radang_otak" },
+      { "t": "Hipoplasia serebelar (Cerebellar hypoplasia)", "c": true },
+      { "t": "Hidrosefalus", "c": false, "r": "penumpukan_cairan_otak" },
+      { "t": "Mielopati", "c": false, "r": "penyakit_sumsum_tulang_belakang" }
+    ]
+  },
+  {
+    "q": "Berapa persentase total volume darah kucing dibandingkan dengan berat badannya?",
+    "cat": "physiology",
+    "d": 9,
+    "options": [
+      { "t": "10% - 12%", "c": false, "r": "pada_anjing" },
+      { "t": "6% - 7%", "c": true },
+      { "t": "3% - 4%", "c": false, "r": "terlalu_rendah" },
+      { "t": "15%", "c": false, "r": "sangat_tinggi" }
+    ]
+  },
+  {
+    "q": "Kucing yang menderita hipertiroidisme biasanya mengalami tumor jinak (adenoma) pada kelenjar tiroid. Berapa persen kasus yang bersifat bilateral (menyerang kedua sisi)?",
+    "cat": "medicine",
+    "d": 9,
+    "options": [
+      { "t": "10% - 20%", "c": false, "r": "minoritas" },
+      { "t": "70% - 80%", "c": true },
+      { "t": "40% - 50%", "c": false, "r": "setengahnya_saja" },
+      { "t": "95% - 100%", "c": false, "r": "terlalu_tinggi" }
+    ]
+  },
+  {
+    "q": "Metode bedah apa yang paling efektif dan permanen untuk menangani kondisi 'Feline Lower Urinary Tract Disease' (FLUTD) parah pada kucing jantan?",
+    "cat": "surgery",
+    "d": 9,
+    "options": [
+      { "t": "Sistotomi", "c": false, "r": "pembukaan_kandung_kemih" },
+      { "t": "Uretrostomi perineal (PU)", "c": true },
+      { "t": "Nefrektomi", "c": false, "r": "pengangkatan_ginjal" },
+      { "t": "Ureterotomi", "c": false, "r": "pembedahan_ureter" }
+    ]
+  },
+  {
+    "q": "Apa nama parasit cacing paru-paru yang menginfeksi kucing domestik melalui inang perantara siput?",
+    "cat": "medicine",
+    "d": 9,
+    "options": [
+      { "t": "Dirofilaria immitis", "c": false, "r": "cacing_jantung" },
+      { "t": "Aelurostrongylus abstrusus", "c": true },
+      { "t": "Toxocara cati", "c": false, "r": "cacing_gelang_usus" },
+      { "t": "Ancylostoma tubaeforme", "c": false, "r": "cacing_tambang" }
+    ]
+  },
+  {
+    "q": "Berapa lama waktu paruh (half-life) eliminasi aspirin pada tubuh kucing akibat rendahnya proses glukuronidasi?",
+    "cat": "pharmacology",
+    "d": 9,
+    "options": [
+      { "t": "2 - 4 jam", "c": false, "r": "pada_manusia" },
+      { "t": "38 - 45 jam", "c": true },
+      { "t": "12 - 16 jam", "c": false, "r": "pada_anjing" },
+      { "t": "72 - 96 jam", "c": false, "r": "terlalu_panjang" }
+    ]
+  },
+  {
+    "q": "Apa istilah medis untuk pengangkatan seluruh kuku dan tulang jari terakhir pada kucing, yang dianggap kejam dan dilarang di banyak negara?",
+    "cat": "surgery",
+    "d": 9,
+    "options": [
+      { "t": "Onychectomy", "c": true },
+      { "t": "Tendonectomy", "c": false, "r": "pemotongan_tendon" },
+      { "t": "Kauterisasi kuku", "c": false, "r": "pembakaran_akar_kuku" },
+      { "t": "Laminectomy", "c": false, "r": "operasi_tulang_belakang" }
+    ]
+  },
+  {
+    "q": "Penyakit 'Feline Panleukopenia' disebabkan oleh virus yang berkerabat dekat dengan virus apa pada anjing?",
+    "cat": "virology",
+    "d": 9,
+    "options": [
+      { "t": "Canine Distemper Virus", "c": false, "r": "morbillivirus" },
+      { "t": "Canine Parvovirus tipe 2 (CPV-2)", "c": true },
+      { "t": "Canine Adenovirus", "c": false, "r": "hepatitis_anjing" },
+      { "t": "Canine Coronavirus", "c": false, "r": "infeksi_pencernaan" }
+    ]
+  },
+  {
+    "q": "Apa yang dimaksud dengan fenomena 'High-Rise Syndrome' pada kucing?",
+    "cat": "physiology",
+    "d": 9,
+    "options": [
+      { "t": "Kucing takut ketinggian", "c": false, "r": "bukan_fobia" },
+      { "t": "Tingkat kelangsungan hidup yang lebih tinggi saat jatuh dari lantai tinggi dibanding lantai rendah karena mencapai terminal velocity", "c": true },
+      { "t": "Ketidakmampuan melompat tinggi", "c": false, "r": "bukan_masalah_fisik" },
+      { "t": "Kecenderungan memanjat pohon", "c": false, "r": "perilaku_normal" }
+    ]
+  },
+  {
+    "q": "Apa nama gen yang mengontrol pola warna solid (non-agouti) pada kucing?",
+    "cat": "genetics",
+    "d": 9,
+    "options": [
+      { "t": "Gen T", "c": false, "r": "gen_tabby" },
+      { "t": "Gen a (non-agouti)", "c": true },
+      { "t": "Gen I", "c": false, "r": "gen_inhibitor" },
+      { "t": "Gen C", "c": false, "r": "gen_albinisme" }
+    ]
+  },
+  {
+    "q": "Kucing penderita asma sering kali diterapi dengan obat inhalasi. Apa nama alat spacer yang dirancang khusus untuk wajah kucing?",
+    "cat": "medicine",
+    "d": 9,
+    "options": [
+      { "t": "OptiChamber", "c": false, "r": "untuk_manusia" },
+      { "t": "Aerokat", "c": true },
+      { "t": "VeroSpacer", "c": false, "r": "alat_umum_lainnya" },
+      { "t": "Nebulizer mask", "c": false, "r": "masker_uap_biasa" }
+    ]
+  },
+  {
+    "q": "Seorang ilmuwan menemukan bahwa kucing domestik tidak menghasilkan protein saliva musin tertentu yang disebut...",
+    "cat": "physiology",
+    "d": 10,
+    "options": [
+      { "t": "MUC1", "c": false, "r": "terdapat_pada_manusia" },
+      { "t": "MUC2", "c": true },
+      { "t": "MUC5B", "c": false, "r": "protein_saliva_manusia" },
+      { "t": "MUC7", "c": false, "r": "pelumas_mulut_manusia" }
+    ]
+  },
+  {
+    "q": "Di mana letak anatomi yang tepat dari kelenjar bulbouretral pada kucing jantan?",
+    "cat": "anatomy",
+    "d": 10,
+    "options": [
+      { "t": "Di dekat leher kandung kemih", "c": false, "r": "posisi_prostat" },
+      { "t": "Di dekat lengkung iskium, sebelum uretra penis", "c": true },
+      { "t": "Di dalam skrotum", "c": false, "r": "area_testis" },
+      { "t": "Di sepanjang ginjal", "c": false, "r": "kelenjar_adrenal" }
+    ]
+  },
+  {
+    "q": "Gen inhibitor (I) menghasilkan warna 'smoke' atau 'silver' pada kucing dengan cara...",
+    "cat": "genetics",
+    "d": 10,
+    "options": [
+      { "t": "Menghancurkan melanosit", "c": false, "r": "menyebabkan_warna_putih" },
+      { "t": "Menekan produksi feomelanin (pigmen kuning/merah)", "c": true },
+      { "t": "Mencegah migrasi pigmen ke ujung rambut", "c": false, "r": "pola_tipped" },
+      { "t": "Meningkatkan produksi eumelanin", "c": false, "r": "rambut_menjadi_hitam_pekat" }
+    ]
+  },
+  {
+    "q": "Berapa tekanan darah sistolik normal (dalam mmHg) pada kucing saat diukur dalam kondisi tidak stres?",
+    "cat": "physiology",
+    "d": 10,
+    "options": [
+      { "t": "90 - 110 mmHg", "c": false, "r": "terlalu_rendah" },
+      { "t": "120 - 140 mmHg", "c": true },
+      { "t": "160 - 180 mmHg", "c": false, "r": "hipertensi_sistolik" },
+      { "t": "60 - 80 mmHg", "c": false, "r": "hipotensi" }
+    ]
+  },
+  {
+    "q": "Dalam patologi kucing, 'Heinz bodies' pada sel darah merah terbentuk karena denaturasi hemoglobin oleh...",
+    "cat": "hematology",
+    "d": 10,
+    "options": [
+      { "t": "Enzim lisis", "c": false, "r": "menghancurkan_sel_langsung" },
+      { "t": "Kerusakan oksidatif pada gugus sulfhidril", "c": true },
+      { "t": "Kekurangan zat besi", "c": false, "r": "mikrositosis" },
+      { "t": "Infeksi bakteri", "c": false, "r": "menyebabkan_hemolisis" }
+    ]
+  },
+  {
+    "q": "Apa nama struktur ligamen elastis yang memungkinkan kucing menarik kembali kukunya ke dalam selubung kuku?",
+    "cat": "anatomy",
+    "d": 10,
+    "options": [
+      { "t": "Ligamen kolateral lateral", "c": false, "r": "ligamen_pada_lutut" },
+      { "t": "Ligamen dorsal elastis (Dorsal elastic ligament)", "c": true },
+      { "t": "Ligamen patelar", "c": false, "r": "tulang_tempurung_lutut" },
+      { "t": "Ligamen kargo", "c": false, "r": "istilah_palsu" }
+    ]
+  },
+  {
+    "q": "Kucing menderita 'Feline Hyperesthesia Syndrome' yang sering dikaitkan dengan aktivitas abnormal pada...",
+    "cat": "neurology",
+    "d": 10,
+    "options": [
+      { "t": "Saraf optik", "c": false, "r": "penglihatan" },
+      { "t": "Sistem saraf pusat atau jalur nosiseptif", "c": true },
+      { "t": "Saraf vestibulokoklear", "c": false, "r": "pendengaran_dan_keseimbangan" },
+      { "t": "Saraf vagus", "c": false, "r": "organ_dalam" }
+    ]
+  },
+  {
+    "q": "Jenis tumor kulit ganas apa yang paling sering muncul akibat bekas suntikan vaksin tertentu pada kucing?",
+    "cat": "oncology",
+    "d": 10,
+    "options": [
+      { "t": "Karsinoma sel skuamosa", "c": false, "r": "terkait_paparan_matahari" },
+      { "t": "Feline Injection-Site Sarcoma (FISS)", "c": true },
+      { "t": "Mast cell tumor", "c": false, "r": "tumor_sel_mast" },
+      { "t": "Melanoma", "c": false, "r": "kanker_pigmen" }
+    ]
+  },
+  {
+    "q": "Penyakit genetik 'Feline Polycystic Kidney Disease' (PKD) paling sering diwariskan secara...",
+    "cat": "genetics",
+    "d": 10,
+    "options": [
+      { "t": "Autosomal resesif", "c": false, "r": "butuh_dua_salinan" },
+      { "t": "Autosomal dominan", "c": true },
+      { "t": "Terkait-X dominan", "c": false, "r": "tergantung_jenis_kelamin" },
+      { "t": "Terkait-X resesif", "c": false, "r": "lebih_banyak_pada_jantan" }
+    ]
+  },
+  {
+    "q": "Zat terapeutik apa yang digunakan untuk mengobati penyakit Feline Infectious Peritonitis (FIP) tipe basah/kering dengan cara menghambat replikasi RNA virus?",
+    "cat": "pharmacology",
+    "d": 10,
+    "options": [
+      { "t": "Prednisolon", "c": false, "r": "kortikosteroid_penekan_imun" },
+      { "t": "GS-441524", "c": true },
+      { "t": "Amoksisilin", "c": false, "r": "antibiotik_bakteri" },
+      { "t": "Ivermectin", "c": false, "r": "antiparasit" }
+    ]
+  },
+  {
+    "q": "Dalam pengobatan hipertiroidisme kucing, radioisotop apa yang digunakan untuk menghancurkan jaringan tiroid yang abnormal secara selektif?",
+    "cat": "oncology",
+    "d": 10,
+    "options": [
+      { "t": "Karbon-14", "c": false, "r": "untuk_penanggalan_arkeologi" },
+      { "t": "Iodium-131 (I-131)", "c": true },
+      { "t": "Teknesium-99m", "c": false, "r": "untuk_pemindaian_diagnostik" },
+      { "t": "Kobalt-60", "c": false, "r": "terapi_radiasi_eksternal" }
+    ]
+  },
+  {
+    "q": "Apa nama sindrom yang ditandai dengan triad klinis: penyakit radang usus (IBD), kolangitis, dan pankreatitis pada kucing?",
+    "cat": "medicine",
+    "d": 10,
+    "options": [
+      { "t": "Sindrom Cushing", "c": false, "r": "hiperadrenokortisisme" },
+      { "t": "Triaditis", "c": true },
+      { "t": "Sindrom Horner", "c": false, "r": "kelainan_saraf_mata" },
+      { "t": "Sindrom Fanconi", "c": false, "r": "kelainan_tubulus_ginjal" }
+    ]
+  },
+  {
+    "q": "Apa nama gen yang menyebabkan pola bintik-bintik putih (piebald spotting) pada bulu kucing?",
+    "cat": "genetics",
+    "d": 10,
+    "options": [
+      { "t": "Gen W", "c": false, "r": "gen_warna_putih_dominan_total" },
+      { "t": "Gen S (Dominan inkomplit)", "c": true },
+      { "t": "Gen C", "c": false, "r": "gen_albinisme_siamese" },
+      { "t": "Gen Ta", "c": false, "r": "gen_abyssinian_tabby" }
+    ]
+  },
+  {
+    "q": "Kondisi 'Acromegaly' pada kucing umumnya didiagnosis melalui pengukuran kadar hormon serum apa?",
+    "cat": "endocrinology",
+    "d": 10,
+    "options": [
+      { "t": "T4 bebas", "c": false, "r": "diagnosis_hipertiroidisme" },
+      { "t": "IGF-1 (Insulin-like Growth Factor 1)", "c": true },
+      { "t": "ACTH", "c": false, "r": "diagnosis_cushing" },
+      { "t": "Fruktosamin", "c": false, "r": "kontrol_diabetes_melitus" }
+    ]
+  },
+  {
+    "q": "Berapa banyak gigi susu (deciduous) yang dimiliki oleh anak kucing sebelum digantikan gigi permanen?",
+    "cat": "anatomy",
+    "d": 10,
+    "options": [
+      { "t": "30", "c": false, "r": "gigi_kucing_dewasa" },
+      { "t": "26", "c": true },
+      { "t": "32", "c": false, "r": "gigi_manusia_dewasa" },
+      { "t": "20", "c": false, "r": "gigi_susu_manusia" }
+    ]
+  },
+  {
+    "q": "Apa nama penyakit jantung kongenital atau didapat yang paling sering menyebabkan kematian mendadak pada kucing ras Maine Coon?",
+    "cat": "cardiology",
+    "d": 10,
+    "options": [
+      { "t": "Kardiomiopati dilatasi (DCM)", "c": false, "r": "otot_jantung_menipis" },
+      { "t": "Kardiomiopati hipertrofik (HCM)", "c": true },
+      { "t": "Stenosis aorta", "c": false, "r": "penyempitan_katup_aorta" },
+      { "t": "Patent Ductus Arteriosus", "c": false, "r": "kelainan_pembuluh_darah_janin" }
+    ]
+  },
+  {
+    "q": "Bakteri gram-negatif intraseluler apa yang menyebabkan penyakit demam cakaran kucing (Cat Scratch Disease) pada manusia?",
+    "cat": "medicine",
+    "d": 10,
+    "options": [
+      { "t": "Pasteurella multocida", "c": false, "r": "bakteri_mulut_kucing" },
+      { "t": "Bartonella henselae", "c": true },
+      { "t": "Chlamydia felis", "c": false, "r": "penyebab_konjungtivitis" },
+      { "t": "Mycoplasma haemofelis", "c": false, "r": "penyebab_anemia_infeksius" }
+    ]
+  },
+  {
+    "q": "Kucing yang mengalami keracunan etilen glikol (antifreeze) akan membentuk kristal apa di dalam ginjalnya?",
+    "cat": "toxicology",
+    "d": 10,
+    "options": [
+      { "t": "Kristal struvit", "c": false, "r": "karena_ph_urin_basa" },
+      { "t": "Kristal kalsium oksalat monohidrat", "c": true },
+      { "t": "Kristal asam urat", "c": false, "r": "jarang_pada_kucing" },
+      { "t": "Kristal sistin", "c": false, "r": "karena_kelainan_metabolisme_bawaan" }
+    ]
+  },
+  {
+    "q": "Bakteri Mycoplasma haemofelis menyerang bagian tubuh kucing mana yang menyebabkan anemia berat?",
+    "cat": "hematology",
+    "d": 10,
+    "options": [
+      { "t": "Sel darah putih", "c": false, "r": "leukopenia" },
+      { "t": "Permukaan luar sel darah merah", "c": true },
+      { "t": "Trombosit", "c": false, "r": "trombositopenia" },
+      { "t": "Sumsum tulang", "c": false, "r": "supresi_sumsum" }
+    ]
+  },
+  {
+    "q": "Spesies kutu mana yang paling dominan ditemukan menginfeksi kucing domestik di seluruh dunia?",
+    "cat": "parasitology",
+    "d": 10,
+    "options": [
+      { "t": "Ctenocephalides canis", "c": false, "r": "kutu_anjing" },
+      { "t": "Ctenocephalides felis", "c": true },
+      { "t": "Pulex irritans", "c": false, "r": "kutu_manusia" },
+      { "t": "Xenopsylla cheopis", "c": false, "r": "kutu_tikus" }
+    ]
+  },
+  {
+    "q": "Apa fungsi dari kelenjar 'Meibom' yang terletak di kelopak mata kucing?",
+    "cat": "anatomy",
+    "d": 10,
+    "options": [
+      { "t": "Memproduksi air mata air", "c": false, "r": "fungsi_kelenjar_lakrimal" },
+      { "t": "Memproduksi lapisan lipid (minyak) dari air mata", "c": true },
+      { "t": "Memproduksi lendir mata", "c": false, "r": "fungsi_sel_goblet" },
+      { "t": "Mengatur kedipan mata", "c": false, "r": "fungsi_otot_orbikularis" }
+    ]
+  },
+  {
+    "q": "Apa nama arteri utama yang menyuplai darah ke otak kucing, yang berbeda strukturnya dengan anjing?",
+    "cat": "anatomy",
+    "d": 10,
+    "options": [
+      { "t": "Arteri karotis internal", "c": false, "r": "menyusut_saat_dewasa" },
+      { "t": "Rete mirabile dari arteri maksilaris", "c": true },
+      { "t": "Arteri vertebralis", "c": false, "r": "suplai_tambahan" },
+      { "t": "Arteri basilaris", "c": false, "r": "cabang_dari_vertebralis" }
+    ]
+  },
+  {
+    "q": "Mutasi genetik autosomal dominan pada gen apa yang menyebabkan kardiomiopati hipertrofik (HCM) pada ras Maine Coon?",
+    "cat": "genetics",
+    "d": 10,
+    "options": [
+      { "t": "Gen PKD1", "c": false, "r": "penyebab_pkd" },
+      { "t": "Gen MYBPC3", "c": true },
+      { "t": "Gen DMD", "c": false, "r": "penyebab_distrofi_otot" },
+      { "t": "Gen COL1A1", "c": false, "r": "penyebab_tulang_rapuh" }
+    ]
+  },
+  {
+    "q": "Jenis anestesi inhalasi apa yang paling dihindari penggunaannya pada kucing penderita asma?",
+    "cat": "pharmacology",
+    "d": 10,
+    "options": [
+      { "t": "Isofluran", "c": false, "r": "aman_dan_standar" },
+      { "t": "Sevofluran", "c": false, "r": "sangat_aman" },
+      { "t": "Eter", "c": false, "r": "metode_kuno_berbahaya" },
+      { "t": "Halotan", "c": true }
+    ]
+  },
+  {
+    "q": "Penyakit 'Feline Panleukopenia' menyebabkan penurunan drastis semua jenis sel darah putih. Namun, sel darah putih mana yang pertama kali hancur?",
+    "cat": "hematology",
+    "d": 10,
+    "options": [
+      { "t": "Limfosit", "c": false, "r": "sel_imun_adaptif" },
+      { "t": "Neutrofil", "c": true },
+      { "t": "Eosinofil", "c": false, "r": "sel_respons_parasit" },
+      { "t": "Basofil", "c": false, "r": "sel_pemicu_inflamasi" }
+    ]
+  },
+  {
+    "q": "Berapa banyak nefron yang dimiliki oleh satu ginjal kucing domestik (jauh lebih sedikit dibanding manusia)?",
+    "cat": "anatomy",
+    "d": 10,
+    "options": [
+      { "t": "1,000,000", "c": false, "r": "jumlah_pada_manusia" },
+      { "t": "200,000", "c": true },
+      { "t": "50,000", "c": false, "r": "terlalu_sedikit" },
+      { "t": "500,000", "c": false, "r": "jumlah_pada_anjing_besar" }
+    ]
+  },
+  {
+    "q": "Apa nama virus yang menyebabkan sarkoma pada kucing dan membutuhkan bantuan virus 'Feline Leukemia Virus' (FeLV) untuk bereplikasi?",
+    "cat": "virology",
+    "d": 10,
+    "options": [
+      { "t": "Feline Calicivirus", "c": false, "r": "virus_flu" },
+      { "t": "Feline Sarcoma Virus (FeSV)", "c": true },
+      { "t": "Feline Syncytium-forming Virus", "c": false, "r": "spumavirus_tanpa_gejala" },
+      { "t": "Feline Immunodeficiency Virus", "c": false, "r": "lentivirus" }
+    ]
+  },
+  {
+    "q": "Apa nama kelainan perkembangan di mana pleura dan selaput jantung anak kucing tidak menutup sempurna, menyebabkan hernia organ perut ke rongga dada?",
+    "cat": "pathology",
+    "d": 10,
+    "options": [
+      { "t": "Hernia umbilikalis", "c": false, "r": "tonjolan_di_pusar" },
+      { "t": "Peritoneopericardial Diaphragmatic Hernia (PPDH)", "c": true },
+      { "t": "Hernia hiatus", "c": false, "r": "tonjolan_lambung" },
+      { "t": "Hernia inguinalis", "c": false, "r": "tonjolan_di_selangkangan" }
+    ]
+  },
+  {
+    "q": "Pada analisis urin kucing, penemuan kristal 'ammonium biurate' biasanya mengindikasikan kelainan organ apa?",
+    "cat": "medicine",
+    "d": 10,
+    "options": [
+      { "t": "Gagal ginjal kronis", "c": false, "r": "kristal_kalsium_oksalat" },
+      { "t": "Shunt portosistemik (kelainan hati)", "c": true },
+      { "t": "Pankreatitis", "c": false, "r": "tidak_berhubungan_dengan_urin" },
+      { "t": "Sistitis idiopatik", "c": false, "r": "hematuria_tanpa_kristal" }
+    ]
+  },
+  {
+    "q": "Jenis neoplasia kulit ganas apa yang sering menyerang area daun telinga putih kucing yang terpapar sinar matahari kronis?",
+    "cat": "oncology",
+    "d": 10,
+    "options": [
+      { "t": "Fibrosarkoma", "c": false, "r": "tumor_jaringan_ikat" },
+      { "t": "Karsinoma sel skuamosa (SCC)", "c": true },
+      { "t": "Lipoma", "c": false, "r": "tumor_lemak_jinak" },
+      { "t": "Basal cell tumor", "c": false, "r": "tumor_jinak_pada_kucing" }
+    ]
+  },
+  {
+    "q": "Hormon tiroid mana yang diukur untuk diagnosis paling akurat dari kasus hipertiroidisme yang meragukan pada kucing?",
+    "cat": "endocrinology",
+    "d": 10,
+    "options": [
+      { "t": "T3 total", "c": false, "r": "kurang_sensitif" },
+      { "t": "T4 bebas (Free T4) dengan dialisis seimbang", "c": true },
+      { "t": "TSH", "c": false, "r": "tidak_tersedia_tes_spesifik_kucing" },
+      { "t": "Kalsitonin", "c": false, "r": "mengatur_kalsium" }
+    ]
+  },
+  {
+    "q": "Penyakit 'Feline Dysautonomia' (Key-Gaskell Syndrome) menyebabkan kerusakan pada sistem saraf mana?",
+    "cat": "neurology",
+    "d": 10,
+    "options": [
+      { "t": "Sistem saraf somatik", "c": false, "r": "kontrol_gerakan_sadar" },
+      { "t": "Sistem saraf otonom (simpatis dan parasimpatis)", "c": true },
+      { "t": "Sistem motorik bawah", "c": false, "r": "menyebabkan_kelemahan_otot" },
+      { "t": "Sistem sensorik murni", "c": false, "r": "hilangnya_rasa_sakit" }
+    ]
+  },
+  {
+    "q": "Apa nama mutasi gen yang menyebabkan rambut keriting dan tebal pada ras American Wirehair?",
+    "cat": "genetics",
+    "d": 10,
+    "options": [
+      { "t": "Gen re", "c": false, "r": "gen_cornish_rex" },
+      { "t": "Gen Wh (Wirehair dominan)", "c": true },
+      { "t": "Gen r", "c": false, "r": "gen_devon_rex" },
+      { "t": "Gen L", "c": false, "r": "gen_bulu_pendek_umum" }
+    ]
+  },
+  {
+    "q": "Racun tikus antikoagulan (seperti warfarin) menyebabkan kematian pada kucing dengan menghambat regenerasi...",
+    "cat": "toxicology",
+    "d": 10,
+    "options": [
+      { "t": "Vitamin C", "c": false, "r": "tidak_berhubungan_pembekuan" },
+      { "t": "Vitamin K1 epoksida", "c": true },
+      { "t": "Trombosit", "c": false, "r": "menyebabkan_trombositopenia" },
+      { "t": "Fibrinogen", "c": false, "r": "protein_akhir_pembekuan" }
+    ]
+  },
+  {
+    "q": "Feline Panleukopenia Virus menargetkan sel-sel inang yang memiliki tingkat pembelahan sel yang sangat cepat karena...",
+    "cat": "virology",
+    "d": 10,
+    "options": [
+      { "t": "Virus tidak memiliki enzim polimerase sendiri", "c": true },
+      { "t": "Dinding sel inang terlalu tebal", "c": false, "r": "sel_hewan_tidak_punya_dinding" },
+      { "t": "Virus membutuhkan lisis sel cepat", "c": false, "r": "efek_akhir_infeksi" },
+      { "t": "Sel inang menghasilkan interferon", "c": false, "r": "menghambat_virus" }
+    ]
+  },
+  {
+    "q": "Bakteri gram-negatif mana yang merupakan patogen sekunder utama penyebab pneumonia parah pada kucing penderita flu?",
+    "cat": "microbiology",
+    "d": 10,
+    "options": [
+      { "t": "Escherichia coli", "c": false, "r": "bakteri_usus" },
+      { "t": "Bordetella bronchiseptica", "c": true },
+      { "t": "Streptococcus canis", "c": false, "r": "bakteri_gram_positif" },
+      { "t": "Staphylococcus aureus", "c": false, "r": "infeksi_kulit" }
+    ]
+  },
+  {
+    "q": "Kondisi 'Myelofibrosis' pada kucing paling sering dikaitkan dengan infeksi virus kronis apa?",
+    "cat": "hematology",
+    "d": 10,
+    "options": [
+      { "t": "Feline Calicivirus", "c": false, "r": "tidak_menyerang_darah" },
+      { "t": "Feline Leukemia Virus (FeLV)", "c": true },
+      { "t": "Feline Herpesvirus", "c": false, "r": "virus_pernapasan" },
+      { "t": "Feline Enteric Coronavirus", "c": false, "r": "infeksi_usus" }
+    ]
+  },
+  {
+    "q": "Kelenjar endokrin mana yang mengalami atrofi pada kucing penderita sindrom Cushing (hiperadrenokortisisme) akibat pemberian steroid jangka panjang?",
+    "cat": "endocrinology",
+    "d": 10,
+    "options": [
+      { "t": "Kelenjar pituitari", "c": false, "r": "produksi_acth" },
+      { "t": "Korteks kelenjar adrenal", "c": true },
+      { "t": "Kelenjar tiroid", "c": false, "r": "hipertiroidisme" },
+      { "t": "Kelenjar paratiroid", "c": false, "r": "metabolisme_kalsium" }
+    ]
+  },
+  {
+    "q": "Kucing yang mengalami penyumbatan uretra total (urethral obstruction) akan mengalami kematian akibat ketidakseimbangan elektrolit apa?",
+    "cat": "physiology",
+    "d": 10,
+    "options": [
+      { "t": "Hiponatremia", "c": false, "r": "kekurangan_natrium" },
+      { "t": "Hiperkalemia (kelebihan kalium)", "c": true },
+      { "t": "Hipokalsemia", "c": false, "r": "kekurangan_kalsium" },
+      { "t": "Hipernatremia", "c": false, "r": "kelebihan_natrium" }
+    ]
+  },
+  {
+    "q": "Untuk mengukur fungsi penyaringan ginjal yang sangat awal pada kucing, tes biomarker apa yang saat ini dianggap lebih sensitif daripada kreatinin?",
+    "cat": "medicine",
+    "d": 10,
+    "options": [
+      { "t": "BUN (Blood Urea Nitrogen)", "c": false, "r": "mudah_dipengaruhi_makanan" },
+      { "t": "SDMA (Symmetric Dimethylarginine)", "c": true },
+      { "t": "ALT", "c": false, "r": "biomarker_kerusakan_hati" },
+      { "t": "Amilase", "c": false, "r": "biomarker_pankreas" }
+    ]
+  },
+  {
+    "q": "Jenis antibodi (immunoglobulin) mana yang paling banyak terdapat dalam sekresi air mata dan air liur kucing untuk pertahanan mukosa?",
+    "cat": "immunology",
+    "d": 10,
+    "options": [
+      { "t": "IgG", "c": false, "r": "antibodi_darah_utama" },
+      { "t": "IgA", "c": true },
+      { "t": "IgM", "c": false, "r": "antibodi_fase_akut" },
+      { "t": "IgE", "c": false, "r": "antibodi_alergi" }
+    ]
+  },
+  {
+    "q": "Spesies cacing pita mana yang menginfeksi kucing melalui konsumsi kutu Ctenocephalides felis?",
+    "cat": "parasitology",
+    "d": 10,
+    "options": [
+      { "t": "Taenia taeniaeformis", "c": false, "r": "inang_perantara_tikus" },
+      { "t": "Dipylidium caninum", "c": true },
+      { "t": "Echinococcus multilocularis", "c": false, "r": "cacing_pita_anjing_dan_rubah" },
+      { "t": "Diphyllobothrium latum", "c": false, "r": "cacing_pita_ikan" }
+    ]
+  },
+  {
+    "q": "Pada sistem pernapasan kucing, otot apa yang berkontraksi untuk menghasilkan suara mendengkur (purring)?",
+    "cat": "physiology",
+    "d": 10,
+    "options": [
+      { "t": "Musculus intercostalis", "c": false, "r": "otot_antara_iga" },
+      { "t": "Otot laring internal (Musculus laryngeus)", "c": true },
+      { "t": "Diafragma", "c": false, "r": "otot_pernapasan_utama" },
+      { "t": "Musculus sternohyoideus", "c": false, "r": "otot_leher" }
+    ]
+  },
+  {
+    "q": "Jenis sel kanker apa yang menyusun sebagian besar kasus limfoma usus kecil tingkat rendah pada kucing?",
+    "cat": "oncology",
+    "d": 10,
+    "options": [
+      { "t": "Sel B (B-cell)", "c": false, "r": "umum_pada_limfoma_tingkat_tinggi" },
+      { "t": "Sel T (T-cell)", "c": true },
+      { "t": "Histiosit", "c": false, "r": "kanker_sel_jaringan" },
+      { "t": "Sel NK (Natural Killer)", "c": false, "r": "sangat_langka" }
+    ]
+  },
+  {
+    "q": "Apa nama protein pengangkut zat besi dalam serum darah kucing yang kadarnya menurun saat terjadi anemia karena peradangan kronis?",
+    "cat": "hematology",
+    "d": 10,
+    "options": [
+      { "t": "Ferritin", "c": false, "r": "penyimpan_zat_besi" },
+      { "t": "Transferrin", "c": true },
+      { "t": "Hemoglobin", "c": false, "r": "pembawa_oksigen_sel_darah" },
+      { "t": "Hemosiderin", "c": false, "r": "pigmen_pemecahan_darah" }
+    ]
+  }
+]
